@@ -21,3 +21,11 @@ rad.json
 *.flf
 #Test results file
 TestResults.xml
+
+# IDE / tooling
+.idea/
+.claude/
+
+# Environment files
+.env
+*.env
